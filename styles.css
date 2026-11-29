@@ -135,7 +135,15 @@ nav a:hover, nav a[aria-current="page"] {
 }
 
 .button:hover { background: var(--accent-hover); color: var(--button-text); }
-.hero .button { margin-top: 1.75rem; }
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+
+.app-store-link img { display: block; width: auto; }
 
 .preview-stage {
   height: clamp(23rem, 44vw, 31rem);
